@@ -95,7 +95,7 @@ WALLPAPER=$(find "${WALLPAPER_DIR}" -type f \( -iname "*.jpg" -o -iname "*.jpeg"
 # Set wallpaper and generate colors\
 WALLPAPER_PATH="${WALLPAPER_DIR}/${WALLPAPER}"
 
-matugen image --source-color-index 0 "$WALLPAPER_PATH" &
+matugen image "$WALLPAPER_PATH" -m "dark" --source-color-index 0 &
 awww img "$WALLPAPER_PATH" \
         --transition-type grow \
         --transition-duration 2 \

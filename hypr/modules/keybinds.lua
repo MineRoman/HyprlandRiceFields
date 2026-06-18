@@ -1,6 +1,6 @@
 -- Set programs that you use
 local terminal    	= "kitty"
-local fileManager 	= "thunar"
+local fileManager 	= "kitty -e yazi"
 local menu        	= "rofi -show drun"
 local browser		= "firefox"
 local discord		= "discord"

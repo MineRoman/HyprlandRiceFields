@@ -11,6 +11,7 @@
 	/*----------Global Properties-------------*/
 	"layer": "top",
 	"position": "top",
+	"output": "DP-3",
 	"spacing": 0,
 	"height": 35,
 	"margin-top": 0,

@@ -95,9 +95,11 @@ WALLPAPER=$(find "${WALLPAPER_DIR}" -type f \( -iname "*.jpg" -o -iname "*.jpeg"
 # Set wallpaper and generate colors\
 WALLPAPER_PATH="${WALLPAPER_DIR}/${WALLPAPER}"
 
-matugen image "$WALLPAPER_PATH" -m "dark" --source-color-index 0 &
 awww img "$WALLPAPER_PATH" \
         --transition-type grow \
         --transition-duration 2 \
-        --transition-fps 120
+        --transition-fps 120 &
+        
+matugen image "$WALLPAPER_PATH" -m "dark" --source-color-index 0 &&
+~/.config/hypr/scripts/starship-update.sh
 

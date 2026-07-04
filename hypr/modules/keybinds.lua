@@ -1,9 +1,11 @@
 -- Set programs that you use
 local terminal    	= "kitty"
-local fileManager 	= "kitty -e yazi"
+local fileManagerT 	= "kitty -e yazi"
+local fileManager	= "nautilus"
 local menu        	= "rofi -show drun"
 local browser		= "firefox"
-local discord		= "discord"
+local discord		= "discord --enable-features=UseOzonePlatform --ozone-platform=wayland"
+local notes			= "obsidian"
 
 ------------------------------
 ---- KEYBINDINGS ----
@@ -18,12 +20,14 @@ local closeWindowBind = hl.bind(mainMod .. " + X", hl.dsp.window.close())
 hl.bind(mainMod .. " + SHIFT + X", hl.dsp.exec_cmd("hyprctl kill"))
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
+hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd(fileManagerT))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("killall waybar 2>/dev/null; waybar & disown"))
 hl.bind(mainMod .. " + escape", hl.dsp.exec_cmd("wlogout"))
 hl.bind(mainMod .. " + O", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
+hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(notes))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(discord))
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 hl.bind(mainMod .. " + space", hl.dsp.exec_cmd("hyprctl switchxkblayout at-translated-set-2-keyboard next"))

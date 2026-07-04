@@ -11,14 +11,18 @@ input_path = '~/.config/matugen/templates/kitty-colors.conf'
 output_path = '~/.config/kitty/colors-gen-kitty.conf'
 post_hook = "kill -SIGUSR1 $(pidof kitty)"
 
-[templates.yazi]
-input_path = '~/.config/matugen/templates/yazi-colors.toml'
-output_path = '~/.config/yazi/theme.toml'
+#[templates.yazi]
+#input_path = '~/.config/matugen/templates/yazi-colors.toml'
+#output_path = '~/.config/yazi/theme.toml'
 
 [templates.hyprland]
 input_path = '~/.config/matugen/templates/hyprland_colors.lua'
 output_path = '~/.config/hypr/colors-gen-hyprland.lua'
 post_hook = 'hyprctl reload'
+
+[templates.hyprlock]
+input_path = '~/.config/matugen/templates/hyprlock-colors.conf'
+output_path = '~/.config/hypr/hyprlock-colors.conf'
 
 [templates.pywalfox]
 input_path = '~/.config/matugen/templates/pywalfox-colors.json'
@@ -31,8 +35,8 @@ output_path = '~/.config/rofi/colors-gen-rofi.rasi'
 
 [templates.gtk3]
 input_path = '~/.config/matugen/templates/gtk-colors.css'
-output_path = '~/.config/gtk-3.0/gtk-colors.css'
+output_path = '~/.config/gtk-3.0/gtk.css'
 
 [templates.gtk4]
 input_path = '~/.config/matugen/templates/gtk-colors.css'
-output_path = '~/.config/gtk-4.0/gtk-colors.css'
+output_path = '~/.config/gtk-4.0/gtk.css'
